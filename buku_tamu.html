@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pemesanan - Sticker Store Space</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 40px; 
+            background-color: #05070a; 
+            color: #ffffff;
+            background-image: linear-gradient(180deg, #05070a 0%, #161a24 100%);
+        }
+        
+        form { 
+            background: rgba(28, 31, 43, 0.9); 
+            padding: 30px; 
+            border-radius: 15px; 
+            box-shadow: 0px 0px 25px rgba(93, 173, 226, 0.4); 
+            max-width: 600px; 
+            margin: auto; 
+            border: 1px solid #5dade2;
+        }
+        
+        h2 { text-align: center; color: #5dade2; text-shadow: 0 0 10px #5dade2; }
+        
+        /* Elemen Fieldset & Legend sesuai Modul 6 [cite: 58, 63] */
+        fieldset { border: 1px solid #5dade2; border-radius: 8px; padding: 20px; }
+        legend { color: #f4d03f; font-weight: bold; padding: 0 10px; font-size: 1.1em; }
+        
+        .input-group { margin-bottom: 20px; }
+        label { font-weight: bold; display: block; margin-bottom: 8px; color: #5dade2; }
+        
+        /* Input styling gelap antariksa */
+        input[type="text"], select, textarea { 
+            width: 100%; 
+            padding: 10px; 
+            box-sizing: border-box; 
+            background-color: #05070a; 
+            color: white; 
+            border: 1px solid #34495e;
+            border-radius: 5px;
+        }
+        input[type="text"]:focus, select:focus, textarea:focus {
+            border-color: #5dade2;
+            outline: none;
+            box-shadow: 0 0 8px #5dade2;
+        }
+        
+        .btn-container { text-align: center; margin-top: 25px; }
+        
+        /* Button sesuai elemen Modul 6 [cite: 117, 129] */
+        .btn-kirim { 
+            background: #27ae60; color: white; padding: 12px 25px; 
+            border: none; cursor: pointer; border-radius: 5px; font-weight: bold;
+        }
+        .btn-reset { 
+            background: #c0392b; color: white; padding: 12px 25px; 
+            border: none; cursor: pointer; border-radius: 5px; font-weight: bold; margin-right: 10px;
+        }
+        .btn-kirim:hover { background: #2ecc71; box-shadow: 0 0 10px #2ecc71; }
+        .btn-reset:hover { background: #e74c3c; box-shadow: 0 0 10px #e74c3c; }
+        
+        a { color: #5dade2; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <h2>Formulir Pemesanan & Buku Tamu</h2>
+
+    <form action="" method="post">
+        <fieldset>
+            <legend>🚀 Data Astronot Pembeli</legend>
+
+            <div class="input-group">
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" placeholder="Contoh: Theo Purba" required>
+            </div>
+
+            <div class="input-group">
+                <label>Jenis Kelamin:</label> 
+                <input type="radio" name="jk" value="L" id="L"> <label style="display:inline; color: white;" for="L">Laki-laki</label>
+                <input type="radio" name="jk" value="P" id="P"> <label style="display:inline; color: white;" for="P">Perempuan</label>
+            </div>
+
+            <div class="input-group">
+                <label for="stiker">Kategori Stiker Antariksa:</label>
+                <select name="stiker" id="stiker">
+                    <option value="anime">Paket Stiker Anime</option>
+                    <option value="coding">Paket Stiker Coding</option>
+                    <option value="custom">Custom Desain Galaksi</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Metode Pembayaran Digital:</label>
+                <input type="checkbox" name="bayar[]" value="tf"> Transfer Bank 
+                <input type="checkbox" name="bayar[]" value="cod" style="margin-left: 15px;"> COD (Bumi Only)
+            </div>
+
+            <div class="input-group">
+                <label for="alamat">Alamat Pengiriman (Koordinat/Alamat):</label>
+                <textarea id="alamat" name="alamat" rows="4" placeholder="Tuliskan alamat lengkap di bumi..."></textarea> 
+            </div>
+
+            <div class="btn-container">
+                <input type="reset" value="Reset Data" class="btn-reset">
+                <input type="submit" value="Luncurkan Pesanan" class="btn-kirim"> 
+            </div>
+        </fieldset>
+    </form>
+
+    <p style="text-align: center; margin-top: 20px;"><a href="index.html">← Kembali ke Stasiun Utama (Beranda)</a></p>
+
+</body>
+</html>
